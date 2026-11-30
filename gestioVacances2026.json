@@ -1,5 +1,5 @@
 {
-  "exportedAt": "26/11/2026 8:45:34",
+  "exportedAt": "30/11/2026 8:07:31",
   "data": {
     "Bonnín Roca, Josep Lluís": {},
     "Amengual Buñola, Guillem A.": {
@@ -684,6 +684,11 @@
           "type": 3,
           "comment": "Visita mèdica"
         }
+      },
+      "2026-11": {},
+      "2026-12": {
+        "7": 1,
+        "14": 2
       }
     },
     "Sánchez Moner, Josep Bernat": {
@@ -1605,8 +1610,7 @@
         "20": {
           "type": 3,
           "comment": "Congrés Tarragona"
-        },
-        "23": 1
+        }
       },
       "2026-12": {
         "7": 1
