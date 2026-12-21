@@ -1,5 +1,5 @@
 {
-  "exportedAt": "21/12/2026 10:55:08",
+  "exportedAt": "21/12/2026 11:06:10",
   "data": {
     "Bonnín Roca, Josep Lluís": {},
     "Amengual Buñola, Guillem A.": {
@@ -1550,7 +1550,14 @@
         "26": 1
       },
       "2026-12": {
-        "7": 2
+        "7": 2,
+        "23": 1,
+        "28": 1,
+        "29": 2,
+        "30": 2
+      },
+      "2027-1": {
+        "4": 2
       }
     },
     "Tirado Ramos, Miguel Ángel": {
